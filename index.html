@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AETERNA - Quantum Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#e5e2e3",
+                        "secondary": "#d1bcff",
+                        "on-tertiary": "#313031",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e5e1e4",
+                        "on-primary-fixed-variant": "#004f54",
+                        "secondary-fixed-dim": "#d1bcff",
+                        "tertiary-fixed-dim": "#c8c6c7",
+                        "outline-variant": "#3b494b",
+                        "on-tertiary-container": "#5f5e5f",
+                        "on-secondary-fixed": "#23005b",
+                        "surface-container": "#201f21",
+                        "on-secondary": "#3c0090",
+                        "on-tertiary-fixed-variant": "#474647",
+                        "on-surface-variant": "#b9cacb",
+                        "on-secondary-container": "#ddcdff",
+                        "primary": "#dbfcff",
+                        "surface-variant": "#353437",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1b1b1d",
+                        "on-secondary-fixed-variant": "#5700c9",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#303032",
+                        "on-surface": "#e5e1e4",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-container-lowest": "#0e0e10",
+                        "on-primary-fixed": "#002022",
+                        "primary-fixed": "#7df4ff",
+                        "on-tertiary-fixed": "#1c1b1c",
+                        "secondary-container": "#7000ff",
+                        "outline": "#849495",
+                        "inverse-surface": "#e5e1e4",
+                        "on-primary-container": "#006970",
+                        "tertiary-container": "#dbd8d9",
+                        "background": "#131315",
+                        "surface-container-high": "#2a2a2c",
+                        "surface-bright": "#39393b",
+                        "surface-tint": "#00dbe9",
+                        "surface-container-highest": "#353437",
+                        "inverse-primary": "#006970",
+                        "on-primary": "#00363a",
+                        "tertiary": "#f8f5f6",
+                        "error": "#ffb4ab",
+                        "primary-container": "#00f0ff",
+                        "surface": "#131315",
+                        "surface-dim": "#131315",
+                        "primary-fixed-dim": "#00dbe9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "container-max": "1440px",
+                        "margin-edge": "64px",
+                        "stack-xl": "80px",
+                        "gutter": "24px",
+                        "stack-xs": "8px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Inter"],
+                        "display-xl": ["Space Grotesk"],
+                        "label-caps": ["Space Grotesk"],
+                        "technical-data": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "display-xl": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.2em", "fontWeight": "700"}],
+                        "technical-data": ["10px", {"lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .cyber-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(42, 42, 46, 0.3) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(42, 42, 46, 0.3) 1px, transparent 1px);
+        }
+        .glow-overlay {
+            background: radial-gradient(circle at center, rgba(0, 240, 255, 0.15) 0%, transparent 60%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative cyber-grid">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-zinc-950/60 dark:bg-zinc-950/60 backdrop-blur-lg border-b border-zinc-800/50 shadow-[0_4px_30px_rgba(0,0,0,0.5)] transition-all">
+<div class="flex justify-between items-center w-full px-10 h-20 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4 text-cyan-400 dark:text-cyan-400 hover:text-cyan-300 hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all cursor-pointer scale-95 active:duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">diamond</span>
+</div>
+<div class="text-2xl font-bold tracking-[0.4em] text-cyan-400 dark:text-cyan-400 font-['Space_Grotesk'] uppercase text-sm">
+                AETERNA
+            </div>
+<div class="flex items-center gap-4 text-cyan-400 dark:text-cyan-400 hover:text-cyan-300 hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all cursor-pointer scale-95 active:duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-20 relative">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<div class="absolute inset-0 glow-overlay z-10"></div>
+<img class="w-full h-full object-cover object-center filter brightness-50 contrast-125" data-alt="A highly detailed, ultra-high-resolution macro photograph of an exquisite luxury diamond and gold necklace suspended against an obsidian black void. The jewelry is illuminated by precise studio rim lighting, casting deep shadows and highlighting the intricate facets of the diamonds. A subtle, ethereal cyan neon glow emanates from the piece, creating a technological opulence aesthetic. Faint blue sci-fi particle effects float gently in the foreground. The mood is extremely premium, mysterious, and futuristic, perfectly bridging high-end artisanal jewelry and interstellar cyberpunk aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO1l6hR7B5rDQoqkpU4hS59FkeaXI9af6HRR_ZIONBwCoQLEXNzv7T7ySQOJwqBIPXhX-grIO7kJdlMVkm5J3LElJVlAwEe-vmwLhjn5OucPvHsN5_BPlSgd6Pd9TqMTT1R8V7dLKnhmVShuqJoFpFoikIjS6_PN9DhSWasKTOPhj2OFW75syJPagAUqpCoSwRmX8GuzW3ss2iKvh7ttiv4FJoZokXNEFl1pezcY7UdzxpY9smIa0wTCdI6bY6KQ_0sMfZyZZWmtA"/>
+</div>
+<div class="relative z-20 container mx-auto px-margin-edge flex flex-col items-center text-center max-w-container-max">
+<div class="mb-stack-md flex items-center gap-2">
+<span class="w-12 h-px bg-primary-container"></span>
+<span class="font-label-caps text-label-caps text-primary-container">EXHIBIT 01</span>
+<span class="w-12 h-px bg-primary-container"></span>
+</div>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-stack-xs uppercase drop-shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+                    QUANTUM COLLECTION
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-stack-xl">
+                    Forged in the stellar nurseries of a digital cosmos. Precision-engineered luxury bridging the gap between ancient metallurgical arts and next-generation aesthetic paradigms.
+                </p>
+<button class="group relative px-8 py-4 border border-primary-container bg-transparent overflow-hidden flex items-center gap-3 transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,240,255,0.4)]">
+<div class="absolute inset-0 bg-primary-container transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300 ease-out z-0"></div>
+<span class="relative z-10 font-label-caps text-label-caps text-primary-container group-hover:text-background transition-colors duration-300">EXPLORE ARCHIVE</span>
+<span class="material-symbols-outlined relative z-10 text-primary-container group-hover:text-background transition-colors duration-300 text-sm">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Technical Specs / Showcase -->
+<section class="py-stack-xl bg-background relative z-20 border-t border-surface-container-high">
+<div class="container mx-auto px-margin-edge max-w-container-max">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-md border-b border-surface-container pb-stack-xs">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase mb-2">Neural Artifacts</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Classified personal augmentation units.</p>
+</div>
+<div class="hidden md:flex gap-4 font-technical-data text-technical-data text-primary-container opacity-60">
+<span>// SEC: OMEGA</span>
+<span>// STATUS: ACTIVE</span>
+<span>// SYS: NOMINAL</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group relative bg-surface-container-low border border-surface-container-high rounded-none overflow-hidden transition-all duration-500 hover:border-primary-container hover:shadow-[0_0_40px_rgba(0,240,255,0.15)] flex flex-col h-[600px]">
+<div class="absolute top-4 right-4 z-20 px-3 py-1 border border-secondary-container bg-background/80 backdrop-blur-md">
+<span class="font-label-caps text-label-caps text-secondary-container tracking-widest text-[10px]">LIMITED PROTOCOL</span>
+</div>
+<div class="relative h-2/3 w-full bg-black flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover object-center opacity-80 group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A highly polished, futuristic platinum and diamond ring floating in a pitch-black void. The ring is incredibly intricate, resembling miniature sci-fi architecture or advanced neural circuitry. Dramatic, high-contrast studio lighting creates sharp highlights on the metallic surfaces and deep shadows, emphasizing the sleek, glassmorphism aesthetic. A very subtle, almost imperceptible cyan aura surrounds the jewelry piece, signifying technological opulence. The overall mood is cold, precise, and profoundly luxurious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA6gJggZ6zN79k-HS8jG0K3BPrq4oyWnzmhQpR_1h9SLZ_P0kE4Sn-TwiC3ce-TZy7yW6WVbbu9zDJ6iqV5oT6OKNAzjH6ha0HDdIqYyw_trOxUcl6B1SmdrmrfGFHVmKsl3uVSGb3FbqqLQUaFDLvc4OqDZVoB3e14ZJWBwnrXTjAefwoa2AoC65bOVqaeW2tqt_2AU6g3A4NA5F03jLCCNnTNgUkz1P8ycyuU3RUmtBRIx8zLmB-bBGPBLc8llYOJu1C8RyuxZ0"/>
+</div>
+<div class="p-6 relative z-20 flex-grow flex flex-col justify-between bg-surface-container-lowest backdrop-blur-xl">
+<div>
+<h3 class="font-headline-lg text-[24px] text-on-surface mb-2 tracking-tight uppercase">Neural Ring</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A monolithic band of carbon-infused platinum, inset with conflict-free synthetic diamonds grown in zero-gravity chambers.</p>
+</div>
+<div class="flex justify-between items-end mt-4">
+<div class="flex flex-col font-technical-data text-technical-data text-outline-variant gap-1">
+<span>MAT: PT-950 / C-FIBER</span>
+<span>GEM: ZG-SYNTH (VS1)</span>
+</div>
+<button class="w-10 h-10 border border-surface-container-high flex items-center justify-center text-primary-container hover:bg-primary-container hover:text-background transition-colors">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">add</span>
+</button>
+</div>
+</div>
+<!-- Active Hover Glow -->
+<div class="absolute bottom-0 left-0 h-[2px] w-0 bg-primary-container group-hover:w-full transition-all duration-500 ease-out z-30 shadow-[0_0_10px_#00f0ff]"></div>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative bg-surface-container-low border border-surface-container-high rounded-none overflow-hidden transition-all duration-500 hover:border-primary-container hover:shadow-[0_0_40px_rgba(0,240,255,0.15)] flex flex-col h-[600px]">
+<div class="relative h-2/3 w-full bg-black flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover object-center opacity-80 group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A pair of elegant, avant-garde earrings hanging suspended in a dark, minimalist space. The earrings feature smooth, flowing obsidian-like forms contrasting with sharp, angular metallic gold elements. Intense studio rim lighting outlines the shapes against the black background, creating a sense of deep void and high-end exclusivity. A faint neon blue accent reflects off the metallic surfaces, grounding the image in a sci-fi, technological opulence aesthetic. The composition is stark and highly refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByB2vekvKdYc-GkDJHG31XAmVgyRtGvDBO6GEH26y2QyQ-qwgVnMBIa4FoUTxJiSbXS2qxo63oi_DzxkIOay_xO2RnzVG8q4kjgRLkm4oxtUubiB0yDVzQ_-AKTV2OLKLcPE_WrQq0egGjrX7TwutxtMowwkLp-fPdgFG7omZgNJLV3v2b7v0U3HptMZWrvnUnfFkqJ9WzS8WrhhZcOi2qhJKkCcHZXD9aUqAR9fwUCkwKxnXKrlKb_zv1wpVcVNuVeyHj_KGW55o"/>
+</div>
+<div class="p-6 relative z-20 flex-grow flex flex-col justify-between bg-surface-container-lowest backdrop-blur-xl">
+<div>
+<h3 class="font-headline-lg text-[24px] text-on-surface mb-2 tracking-tight uppercase">Celestial Earrings</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Gravitational aesthetic manipulators. Obsidian glass shards suspended in kinetic titanium frames.</p>
+</div>
+<div class="flex justify-between items-end mt-4">
+<div class="flex flex-col font-technical-data text-technical-data text-outline-variant gap-1">
+<span>MAT: TI-AERO / OBSIDIAN</span>
+<span>MEC: KINETIC PIVOT</span>
+</div>
+<button class="w-10 h-10 border border-surface-container-high flex items-center justify-center text-primary-container hover:bg-primary-container hover:text-background transition-colors">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">add</span>
+</button>
+</div>
+</div>
+<!-- Active Hover Glow -->
+<div class="absolute bottom-0 left-0 h-[2px] w-0 bg-primary-container group-hover:w-full transition-all duration-500 ease-out z-30 shadow-[0_0_10px_#00f0ff]"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-900 bg-black dark:bg-black text-cyan-400 dark:text-cyan-400 font-['Space_Grotesk'] text-[10px] tracking-widest uppercase opacity-80 hover:opacity-100 relative z-30">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-20 gap-10 max-w-[1440px] mx-auto">
+<div class="text-cyan-400 font-black text-lg">
+                AETERNA
+            </div>
+<nav class="flex gap-8 flex-wrap justify-center text-zinc-600">
+<a class="hover:text-cyan-400 transition-colors duration-500" href="#">COLLECTIONS</a>
+<a class="hover:text-cyan-400 transition-colors duration-500" href="#">BESPOKE</a>
+<a class="hover:text-cyan-400 transition-colors duration-500" href="#">HERITAGE</a>
+<a class="hover:text-cyan-400 transition-colors duration-500" href="#">LEGAL</a>
+</nav>
+<div class="text-zinc-600 text-right">
+                © 2024 AETERNA LABORATORIES. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>
